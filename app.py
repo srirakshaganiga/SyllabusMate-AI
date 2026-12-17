@@ -2,7 +2,7 @@ import streamlit as st
 from pathlib import Path
 from pdf_processor import extract_pdf_pages
 from rag_pipeline import build_index, answer_question, clear_index
-from assistant_tools import run_study_tool
+from assistant_tools_gemini import run_study_tool
 from database import init_db, save_chat, load_chats, save_progress, load_progress
 
 BASE = Path(__file__).parent
